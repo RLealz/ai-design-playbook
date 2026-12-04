@@ -1,13 +1,13 @@
-# 🎨 AI Design Playbook & Meta-Skill Ecosystem (v2.2)
+# 🎨 AI Design Playbook & Meta-Skill Ecosystem (v2.3)
 
 **Stop shipping generic AI slop.**  
 `ai-design-playbook` is a hybrid **Phase-0 Pre-Design Discovery & Decision-Tree Router, 15 Multi-Skill Workflow Combos (`Combo 0` + `Combos 1–14`), 6 `DESIGN.md` + OKLCH Token Presets, 12 Runnable Starter Templates, and a Security-Auditing Upstream Installer** for AI coding agents (**Claude Code**, **Antigravity / Gemini CLI**, **Cursor**, **Codex**, and **Windsurf**).
 
-Inspired by [`elayadesign/ai-design-skills`](https://github.com/elayadesign/ai-design-skills), v2.2 turns curated design knowledge into a deterministic end-to-end production engine:
-1. **16 Built-in MIT Meta-Skills (`skills/*/SKILL.md`)**: Ready to drop directly into your agent—including `design-router` v2.2 (Phase 0 Pre-Design Discovery + single-engine decision matrices + 6 anti-slop laws + 4-step visual QA), **`combo-discovery-audit` (`Combo 0` Pre-Design Website & Brief Analysis)**, and **14 execution Combo Orchestrators**.
+Inspired by [`elayadesign/ai-design-skills`](https://github.com/elayadesign/ai-design-skills), v2.3 turns curated design knowledge into a deterministic end-to-end production engine:
+1. **16 Built-in MIT Meta-Skills (`skills/*/SKILL.md`)**: Ready to drop directly into your agent—including `design-router` v2.3 (Phase 0 Pre-Design Discovery + single-engine decision matrices + 6 anti-slop laws + 4-step visual QA), **`combo-discovery-audit` (`Combo 0` Pre-Design Website & Brief Analysis)**, and **14 execution Combo Orchestrators**.
 2. **6 Aesthetic `DESIGN.md` + Tailwind v4 OKLCH Presets (`presets/*/`)**: Drop-in `DESIGN.md` contracts paired with production `tokens.css` variables (`obsidian-precision`, `swiss-editorial`, `tactile-daylight-bento`, `industrial-blueprint`, `atmospheric-cinema`, `kinetic-neo-brutalist`).
 3. **12 Complete Runnable Starter Templates (`templates/*/`)**: Copy-ready scaffolds starting with **Pre-Design Live Website Surface Auditing & Brand Fact-Locking (`discovery-audit-pack`)**, plus **Higgsfield Full-Stack Cinema Websites (TanStack SSR + Cloudflare D1 + A4 ScrollScrub + X-Ray)**, **Next.js B2B Scope/Dossier Configurators**, **0%-Idle Resilient GLSL 3D Stages**, **Client Boardroom Multi-Direction Galleries + Playwright 6-Viewport QA Probes**, Asymmetric Landing Pages, 4-Act Spline Scrollytelling, AI Agent Cockpits, 60fps Remotion Trailers, 12-Col HTML/SVG Decks, 3D Cutaways, and a 4-Stack Mobile/Spatial Pack.
-4. **95 Curated Upstream Skills (`registry.json`) — Zero Orphans**: Selective, on-demand installation of the best open-source UI, GSAP, Three.js, Blender 5.2, WebGL, Remotion, Storycraft Cinema, Mobile/Spatial, and Diagram skills directly from their upstream GitHub repositories—preserving upstream licenses (`MIT`, `Apache-2.0`, `AGPL-3.0`).
+4. **103 Curated Upstream Skills (`registry.json`) — Zero Orphans**: Selective, on-demand installation of the best open-source UI, GSAP, Three.js, Blender 5.2, WebGL, Remotion, Storycraft Cinema, Mobile/Spatial, and Diagram skills directly from their upstream GitHub repositories—preserving upstream licenses (`MIT`, `Apache-2.0`, `AGPL-3.0`, `GPL-3.0`).
 5. **Portable Quarantine Security Scanner (`install.ps1` / `install.sh`)**: Every upstream skill is cloned with Git hooks disabled into an isolated quarantine directory, scanned for **prompt injection overrides, hidden bidirectional Unicode characters, malicious `package.json` lifecycle hooks, and remote shell execution pipes**, and auto-flattened if it contains a multi-skill suite.
 
 ---
@@ -79,7 +79,7 @@ chmod +x install.sh
 <summary><strong>3. Install Any of the 15 Workflow Combos (Fetches & Security-Audits Upstream Skills)</strong></summary>
 
 ```powershell
-# List all 16 Meta-Skills, 15 Combos, 6 Presets, 12 Templates, and 95 Upstream Skills
+# List all 16 Meta-Skills, 15 Combos, 6 Presets, 12 Templates, and 103 Upstream Skills
 .\install.ps1 -List
 
 .\install.ps1 -Combo discovery-audit -Target antigravity       # Combo 0: Pre-Design Website Audit & Fact-Lock
@@ -252,6 +252,10 @@ These are our primary agent skills that enforce design logic, reject AI slop, ex
   * **[`jhartquist/claude-remotion-kickstart`](https://github.com/jhartquist/claude-remotion-kickstart)**: Programmatic video creation workflow with Claude Code and Remotion.
   * **[`pexoai/pexo-skills`](https://github.com/pexoai/pexo-skills)**, **[`cclank/lanshu-create-ai-presenter-video`](https://github.com/cclank/lanshu-create-ai-presenter-video)**, **[`gnipbao/story-to-handdrawn-video`](https://github.com/gnipbao/story-to-handdrawn-video)**, **[`letuandat131/whiteboard-animation-vi`](https://github.com/letuandat131/whiteboard-animation-vi)**, & **[`0xsline/StoryGen-Atelier`](https://github.com/0xsline/StoryGen-Atelier)**: Multimodal image/audio/video content creation, presenter video, hand-drawn comic animation, moving-hand whiteboard animation, and Gemini + Veo automated storyboarding.
   * **[`bergside/design-md-chrome`](https://github.com/bergside/design-md-chrome)** & **[`ConardLi/garden-skills`](https://github.com/ConardLi/garden-skills)**: Chrome style extractor for `DESIGN.md` skill generation and multi-skill web design collection.
+  * **[`oil-oil/oil-ui`](https://github.com/oil-oil/oil-ui)** (`oil-ui`, `oil-motion-effect`): UI direction comparison + browser-screenshot refinement and tactile micro-interaction contact-sheet motion QA.
+  * **[`emilkowalski/skills`](https://github.com/emilkowalski/skills)** (`emil-design-eng`) & **[`benjitaylor/skills`](https://github.com/benjitaylor/skills)** (`stageshow`): Design-engineering taste, custom easing, and choreographed faux UI / cursor walkthroughs.
+  * **[`fatihaydost/brand-identity-skill`](https://github.com/fatihaydost/brand-identity-skill)** (`brand-identity`) & **[`ClarkOhlenbusch/system-flow-diagrams`](https://github.com/ClarkOhlenbusch/system-flow-diagrams)** (`system-flow-diagrams`): Cohesive logo/type/palette brand kits with DTCG/PDF deliverables and interactive step-through architecture flow diagrams.
+  * **[`Aaryan1524/Visualize`](https://github.com/Aaryan1524/Visualize)** (`visualize`) & **[`wrong-nebula/forma`](https://github.com/wrong-nebula/forma)** (`forma`): Interactive Chrome-verified 3D CAD / tactile 2D explainers with Kokoro narration, and pure-Rust 16.9ms headless 3D B-rep modeling.
 
 ---
 
@@ -344,6 +348,9 @@ Curated component libraries, shader playgrounds, brand `DESIGN.md` vaults, and i
 | **[`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill)** | Video/Audio Processing | Exposes 42 local FFmpeg video/audio editing tools via a machine-readable contract and MCP server. |
 | **[`CopilotKit/generative-ui`](https://github.com/CopilotKit/generative-ui)** | Generative UI Protocols | Reference MCP Apps, AG-UI, and A2UI/Open-JSON-UI generative interface implementations. |
 | **[`allvoicelab/AllVoiceLab-MCP`](https://github.com/allvoicelab/AllVoiceLab-MCP)** | Voice & Video Dubbing | Official MCP server for TTS voiceovers, voice cloning, and video translation. |
+| **[`wrong-nebula/forma`](https://github.com/wrong-nebula/forma)** (`Forma MCP`) | Headless Rust 3D CAD | Pure-Rust B-rep modeling engine & zero-GPU studio renderer (~16.9ms GLB export via declarative pipe syntax). |
+
+*(Additional ecosystem video & interior-design resources indexed in `registry.json`: **[`ghost233lism/StateWeaver`](https://github.com/ghost233lism/StateWeaver)** & **[`MeltFlexDevs/skills`](https://github.com/MeltFlexDevs/skills)**.)*
 
 ---
 

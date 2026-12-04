@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "name": "ai-design-playbook",
-  "description": "Hybrid AI Design Meta-Router with Phase 0 Pre-Design Discovery, 15 Workflow Combos (Combo 0 + Combos 1-14), 6 DESIGN.md Token Presets, 12 Runnable Starter Templates, and 95 Security-Audited Upstream Skills.",
+  "description": "Hybrid AI Design Meta-Router with Phase 0 Pre-Design Discovery, 15 Workflow Combos (Combo 0 + Combos 1-14), 6 DESIGN.md Token Presets, 12 Runnable Starter Templates, and 103 Security-Audited Upstream Skills.",
   "localSkills": [
     {
       "id": "design-router",
@@ -115,7 +115,10 @@
         "motionsites-web-builder",
         "unslop",
         "design-for-ai",
-        "claude-design-skill"
+        "claude-design-skill",
+        "oil-ui",
+        "oil-motion-effect",
+        "emil-design-eng"
       ]
     },
     "scroll-3d-world": {
@@ -144,7 +147,9 @@
         "anatomy",
         "dimensional-drawing",
         "cutaway",
-        "teardown"
+        "teardown",
+        "visualize",
+        "forma"
       ]
     },
     "vibe-prototyping": {
@@ -162,7 +167,11 @@
         "make-interfaces-feel-better",
         "unslop",
         "klad",
-        "huashu-design"
+        "huashu-design",
+        "oil-ui",
+        "oil-motion-effect",
+        "stageshow",
+        "emil-design-eng"
       ]
     },
     "viral-launch-video": {
@@ -181,7 +190,8 @@
         "bang-motion",
         "openmontage",
         "claude-remotion-kickstart",
-        "ffmpeg-skill"
+        "ffmpeg-skill",
+        "stageshow"
       ]
     },
     "steal-like-an-artist": {
@@ -219,7 +229,9 @@
         "floorplan",
         "effective-html",
         "beautify-github-readme",
-        "higgsfield-skills"
+        "higgsfield-skills",
+        "brand-identity",
+        "system-flow-diagrams"
       ]
     },
     "storycraft-studio": {
@@ -259,7 +271,8 @@
         "story-to-handdrawn-video",
         "stickman-video-director",
         "finance-explainer",
-        "ffmpeg-skill"
+        "ffmpeg-skill",
+        "visualize"
       ]
     },
     "product-agent-ui": {
@@ -276,7 +289,11 @@
         "styleseed",
         "design-for-ai",
         "make-interfaces-feel-better",
-        "unslop"
+        "unslop",
+        "oil-ui",
+        "oil-motion-effect",
+        "stageshow",
+        "emil-design-eng"
       ]
     },
     "blender-game-assets": {
@@ -292,7 +309,8 @@
         "wobnimo-mascot",
         "spritecast",
         "pixelfx",
-        "3dviz-pro-max"
+        "3dviz-pro-max",
+        "forma"
       ]
     },
     "brand-social-growth": {
@@ -308,7 +326,8 @@
         "lanshu-create-ai-presenter-video",
         "logo-design-skill",
         "motionmaxxing",
-        "ffmpeg-skill"
+        "ffmpeg-skill",
+        "brand-identity"
       ]
     },
     "mobile-spatial-ui": {
@@ -322,7 +341,8 @@
         "motion-design-skill",
         "design-motion-principles",
         "make-interfaces-feel-better",
-        "text-to-lottie"
+        "text-to-lottie",
+        "emil-design-eng"
       ]
     },
     "higgsfield-websites": {
@@ -1115,6 +1135,70 @@
       "category": "Core Design Engines",
       "license": "MIT",
       "description": "Extracts live website styles and tokens directly into DESIGN.md files and reusable AI design skills."
+    },
+    {
+      "id": "oil-ui",
+      "repo": "oil-oil/oil-ui",
+      "subPath": "",
+      "category": "Core Design Engines",
+      "license": "MIT",
+      "description": "UI design skill that proposes concrete visual directions, compares 3 distinct directions side by side, and refines against real browser screenshots."
+    },
+    {
+      "id": "oil-motion-effect",
+      "repo": "oil-oil/oil-ui",
+      "subPath": "skills/oil-motion-effect",
+      "category": "Design Logic & Motion Grammar",
+      "license": "MIT",
+      "description": "Tactile micro-interaction and motion polish skill with frame-by-frame contact-sheet checking for presses, popovers, and exits."
+    },
+    {
+      "id": "brand-identity",
+      "repo": "fatihaydost/brand-identity-skill",
+      "subPath": "skills/brand-identity",
+      "category": "Decks, Diagrams & Publications",
+      "license": "MIT",
+      "description": "Designs cohesive brand identities (logo mark, typography, WCAG-checked palette, DTCG/Tailwind tokens, and 8/13-page PDF brand kit) from one brief."
+    },
+    {
+      "id": "visualize",
+      "repo": "Aaryan1524/Visualize",
+      "subPath": "",
+      "category": "3D, WebGL & Animation",
+      "license": "MIT",
+      "description": "Turns a one-line request into an interactive 3D WebGL CAD cutaway or tactile 2D explainer verified in headless Chrome with dual independent reviewers and offline Kokoro voiceover."
+    },
+    {
+      "id": "stageshow",
+      "repo": "benjitaylor/skills",
+      "subPath": "stageshow",
+      "category": "Core Design Engines",
+      "license": "Unknown",
+      "description": "Builds polished, choreographed faux UI illustrations, bento showcase modules, and animated cursor walkthroughs with gold reference examples."
+    },
+    {
+      "id": "emil-design-eng",
+      "repo": "emilkowalski/skills",
+      "subPath": "skills/emil-design-eng",
+      "category": "Design Logic & Motion Grammar",
+      "license": "MIT",
+      "description": "Design engineering skill distilling practical craft on when to animate, custom easing curves, responsive controls, and Before/After/Why code reviews."
+    },
+    {
+      "id": "forma",
+      "repo": "wrong-nebula/forma",
+      "subPath": "SKILL.md",
+      "category": "3D, WebGL & Animation",
+      "license": "GPL-3.0",
+      "description": "Pure-Rust headless 3D B-rep CAD modeling and zero-GPU studio rendering skill (~16.9ms GLB export via declarative Forma-Pipe syntax and MCP)."
+    },
+    {
+      "id": "system-flow-diagrams",
+      "repo": "ClarkOhlenbusch/system-flow-diagrams",
+      "subPath": "system-flow-diagrams",
+      "category": "Decks, Diagrams & Publications",
+      "license": "MIT",
+      "description": "Generates interactive, responsive HTML/SVG system-flow diagrams with movable cards, boundaries, curved arrows, and step-through narration."
     }
   ],
   "designResources": [
@@ -1381,6 +1465,18 @@
       "url": "https://github.com/anomalyco/rune",
       "repo": "anomalyco/rune",
       "category": "Rust Native UI Framework"
+    },
+    {
+      "name": "StateWeaver",
+      "url": "https://github.com/ghost233lism/StateWeaver",
+      "repo": "ghost233lism/StateWeaver",
+      "category": "Multi-Agent Long-Horizon Video Studio"
+    },
+    {
+      "name": "MeltFlex Interior Skills",
+      "url": "https://github.com/MeltFlexDevs/skills",
+      "repo": "MeltFlexDevs/skills",
+      "category": "AI Interior Design Skills & MCP"
     }
   ],
   "mcpServers": [
@@ -1448,6 +1544,11 @@
       "name": "AllVoiceLab-MCP",
       "repo": "allvoicelab/AllVoiceLab-MCP",
       "domain": "Voice & Video Dubbing"
+    },
+    {
+      "name": "Forma MCP",
+      "repo": "wrong-nebula/forma",
+      "domain": "Headless Rust 3D CAD & GLB Export"
     }
   ],
   "presets": [

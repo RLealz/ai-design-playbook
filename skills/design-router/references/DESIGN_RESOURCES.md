@@ -76,6 +76,8 @@ This reference file is packaged directly inside `design-router` so AI coding age
 * **[Ink Studio (`siliconjungle/shapeshift-labs-ink-studio`)](https://github.com/siliconjungle/shapeshift-labs-ink-studio)**: Sculpting, animation, and simulation toolkit for pixel-art Gaussian splats.
 * **[Crucible (`codepawl/crucible`)](https://github.com/codepawl/crucible)**: Agent-driven JavaScript 3D scene engine paired with dedicated scene-building and rendering skills.
 * **[NeonClipping (`iamajmeena/neonclipping`)](https://github.com/iamajmeena/neonclipping)** & **[PeakCut (`haziqahmedqasmi/PeakCut`)](https://github.com/haziqahmedqasmi/PeakCut)**: Self-hosted AI short-form video clipping engines with local captions and 9:16 reframing.
+* **[StateWeaver (`ghost233lism/StateWeaver`)](https://github.com/ghost233lism/StateWeaver)**: Multi-agent story-state video production framework maintaining character, prop, and scene consistency across long-horizon clips.
+* **[MeltFlex Interior Skills (`MeltFlexDevs/skills`)](https://github.com/MeltFlexDevs/skills)**: AI interior design & room restyling skill suite paired with the MeltFlex MCP API.
 
 * **Generative Image & Video Prompt Vaults**:
   * **[Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)**, **[Awesome Nano Banana Images](https://github.com/PicoTrex/Awesome-Nano-Banana-images)**, & **[Awesome NanoBanana Pro](https://github.com/ZeroLu/awesome-nanobanana-pro)**: 10,000+ curated Gemini image generation prompts and visual studies.
@@ -106,3 +108,4 @@ This reference file is packaged directly inside `design-router` so AI coding age
 | **[`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill)** | Video/Audio Processing | Exposes 42 local FFmpeg video/audio editing tools via a machine-readable contract and MCP server. |
 | **[`CopilotKit/generative-ui`](https://github.com/CopilotKit/generative-ui)** | Generative UI Protocols | Reference MCP Apps, AG-UI, and A2UI/Open-JSON-UI generative interface implementations. |
 | **[`allvoicelab/AllVoiceLab-MCP`](https://github.com/allvoicelab/AllVoiceLab-MCP)** | Voice & Video Dubbing | Official MCP server for TTS voiceovers, voice cloning, and video translation. |
+| **[`wrong-nebula/forma`](https://github.com/wrong-nebula/forma)** (`Forma MCP`) | Headless Rust 3D CAD | Pure-Rust B-rep modeling engine & zero-GPU studio renderer (~16.9ms GLB export via declarative pipe syntax). |

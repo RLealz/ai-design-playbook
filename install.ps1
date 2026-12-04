@@ -108,13 +108,25 @@ function Test-SkillSecurity([string]$ScanDir, [string]$SkillId) {
 
     Write-Host "  [AUDIT] Running static quarantine security audit on '$SkillId'..." -ForegroundColor Cyan
 
-    # Prefer external Python scanner if configured on host
-    $ScannerPy = "$RepoRoot\scripts\scan_quarantine.py"
+    # Prefer bundled or env-configured Python scanner if available
+    $ScannerPy = if ($env:QUARANTINE_SCANNER) { $env:QUARANTINE_SCANNER } else { Join-Path $RepoRoot "scripts\scan_quarantine.py" }
     $PyCmd = $null
-    if (Test-Path "python.exe") {
-        $PyCmd = "python.exe"
-    } elseif (Get-Command python -ErrorAction SilentlyContinue) {
-        $PyCmd = (Get-Command python).Source
+    foreach ($pyName in @("py", "python3", "python")) {
+        $cmd = Get-Command $pyName -ErrorAction SilentlyContinue
+        if ($cmd) {
+            try {
+                $prevEap = $ErrorActionPreference
+                $ErrorActionPreference = "Continue"
+                & $cmd.Source --version *> $null
+                $code = $LASTEXITCODE
+                $ErrorActionPreference = $prevEap
+                if ($code -eq 0) {
+                    $PyCmd = $cmd.Source
+                    break
+                }
+            } catch {
+            }
+        }
     }
 
     if ((Test-Path $ScannerPy) -and $PyCmd) {
@@ -206,11 +218,21 @@ function Install-UpstreamSkill([string]$SkillId, [string]$DestRoot) {
         Write-Host "`n[FETCH] Cloning '$SkillId' from $($UpEntry.repo) (License: $($UpEntry.license))..." -ForegroundColor Cyan
 
         if ($UpEntry.subPath -and $UpEntry.subPath -ne "") {
-            & git clone --depth 1 --filter=blob:none --sparse -c core.hooksPath=NUL $RepoUrl $TempRoot 2>&1 | Out-Null
-            Push-Location $TempRoot
-            & git sparse-checkout set $UpEntry.subPath 2>&1 | Out-Null
-            Pop-Location
-            $SourcePayload = Join-Path $TempRoot ($UpEntry.subPath -replace '/', '\')
+            $subClean = $UpEntry.subPath.TrimStart('/')
+            if ($subClean -match '\.[A-Za-z0-9]+$') {
+                & git clone --depth 1 --filter=blob:none --no-checkout -c core.hooksPath=NUL $RepoUrl $TempRoot 2>&1 | Out-Null
+                Push-Location $TempRoot
+                & git sparse-checkout init --no-cone 2>&1 | Out-Null
+                & git sparse-checkout set "/$subClean" 2>&1 | Out-Null
+                & git checkout 2>&1 | Out-Null
+                Pop-Location
+            } else {
+                & git clone --depth 1 --filter=blob:none --sparse -c core.hooksPath=NUL $RepoUrl $TempRoot 2>&1 | Out-Null
+                Push-Location $TempRoot
+                & git sparse-checkout set $UpEntry.subPath 2>&1 | Out-Null
+                Pop-Location
+            }
+            $SourcePayload = Join-Path $TempRoot ($subClean -replace '/', '\')
         } else {
             & git clone --depth 1 --filter=blob:none -c core.hooksPath=NUL $RepoUrl $TempRoot 2>&1 | Out-Null
             $SourcePayload = $TempRoot
@@ -219,6 +241,13 @@ function Install-UpstreamSkill([string]$SkillId, [string]$DestRoot) {
         if (-not (Test-Path $SourcePayload)) {
             Write-Warning "  [WARN] Subpath '$($UpEntry.subPath)' not found in $($UpEntry.repo); falling back to repo root."
             $SourcePayload = $TempRoot
+        }
+
+        if (Test-Path $SourcePayload -PathType Leaf) {
+            $LeafStage = Join-Path $TempRoot "_leaf_stage"
+            New-Item -ItemType Directory -Force -Path $LeafStage | Out-Null
+            Copy-Item -Path $SourcePayload -Destination $LeafStage -Force
+            $SourcePayload = $LeafStage
         }
 
         $GitFolder = Join-Path $TempRoot ".git"

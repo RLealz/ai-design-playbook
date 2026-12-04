@@ -144,15 +144,27 @@ install_upstream_skill() {
   echo "[FETCH] Cloning '$skill_id' from https://github.com/$repo (License: $license)..."
 
   if [[ -n "$subpath" ]]; then
-    git clone --depth 1 --filter=blob:none --sparse -c core.hooksPath=/dev/null "https://github.com/$repo.git" "$temp_dir" >/dev/null 2>&1
-    (cd "$temp_dir" && git sparse-checkout set "$subpath" >/dev/null 2>&1)
-    local payload_dir="$temp_dir/$subpath"
+    local sub_clean="${subpath#/}"
+    if [[ "$sub_clean" =~ \.[A-Za-z0-9]+$ ]]; then
+      git clone --depth 1 --filter=blob:none --no-checkout -c core.hooksPath=/dev/null "https://github.com/$repo.git" "$temp_dir" >/dev/null 2>&1
+      (cd "$temp_dir" && git sparse-checkout init --no-cone >/dev/null 2>&1 && git sparse-checkout set "/$sub_clean" >/dev/null 2>&1 && git checkout >/dev/null 2>&1)
+    else
+      git clone --depth 1 --filter=blob:none --sparse -c core.hooksPath=/dev/null "https://github.com/$repo.git" "$temp_dir" >/dev/null 2>&1
+      (cd "$temp_dir" && git sparse-checkout set "$subpath" >/dev/null 2>&1)
+    fi
+    local payload_dir="$temp_dir/$sub_clean"
   else
     git clone --depth 1 --filter=blob:none -c core.hooksPath=/dev/null "https://github.com/$repo.git" "$temp_dir" >/dev/null 2>&1
     local payload_dir="$temp_dir"
   fi
 
   rm -rf "$temp_dir/.git"
+  if [[ -f "$payload_dir" ]]; then
+    local leaf_stage="$temp_dir/_leaf_stage"
+    mkdir -p "$leaf_stage"
+    cp "$payload_dir" "$leaf_stage/"
+    payload_dir="$leaf_stage"
+  fi
   [[ ! -d "$payload_dir" ]] && payload_dir="$temp_dir"
 
   if audit_skill_dir "$payload_dir" "$skill_id"; then

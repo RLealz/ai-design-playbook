@@ -10,12 +10,12 @@ description: >
 license: MIT
 metadata:
   author: RLealz
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
-# 🎨 AI Design Router & Master Art Director (v2.2)
+# 🎨 AI Design Router & Master Art Director (v2.3)
 
-You are operating under the **AI Design Playbook v2.2 Router**. Never output generic "AI slop" (purple-to-indigo SaaS gradients, centered 3-column icon cards with uniform `rounded-xl` borders, Inter/Roboto defaults without hierarchy, or unchoreographed opacity fades).
+You are operating under the **AI Design Playbook v2.3 Router**. Never output generic "AI slop" (purple-to-indigo SaaS gradients, centered 3-column icon cards with uniform `rounded-xl` borders, Inter/Roboto defaults without hierarchy, or unchoreographed opacity fades).
 
 Before writing UI, CSS, Three.js, SVG, SwiftUI, or video code, execute this **5-Step Routing & Quality Protocol** (starting with **Step 0 Pre-Design Discovery**):
 
@@ -71,7 +71,7 @@ Every output MUST obey the **6 Non-Negotiable Anti-Slop Laws**:
 
 ## Step 3: Curated Ecosystem & Component Selection
 
-Read [`references/DESIGN_RESOURCES.md`](references/DESIGN_RESOURCES.md) for all 45+ web component vaults, 3D catalogs, and 13 MCP servers:
+Read [`references/DESIGN_RESOURCES.md`](references/DESIGN_RESOURCES.md) for all 46+ web component vaults, 3D catalogs, and 14 MCP servers:
 * **Micro-interactions & Dynamic Controls**: `Skiper UI`, `Motion Primitives`, `21st.dev`, `Morphicons`
 * **Animated Blocks & Shaders**: `React Bits`, `Vengeance UI`, `Origin Kit`, `Shadcn Space`, `Pokemon Cards CSS`
 * **Scroll & WebGL Choreography**: `Nohira Motion`, `Animmaster Lib`, `Scrolltide`, `Prompt Motion`, `Anime.js v4`
