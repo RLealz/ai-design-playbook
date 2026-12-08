@@ -1,13 +1,13 @@
-# 🎨 AI Design Playbook & Meta-Skill Ecosystem (v2.3)
+# 🎨 AI Design Playbook & Meta-Skill Ecosystem (v2.4)
 
 **Stop shipping generic AI slop.**  
 `ai-design-playbook` is a hybrid **Phase-0 Pre-Design Discovery & Decision-Tree Router, 15 Multi-Skill Workflow Combos (`Combo 0` + `Combos 1–14`), 6 `DESIGN.md` + OKLCH Token Presets, 12 Runnable Starter Templates, and a Security-Auditing Upstream Installer** for AI coding agents (**Claude Code**, **Antigravity / Gemini CLI**, **Cursor**, **Codex**, and **Windsurf**).
 
-Inspired by [`elayadesign/ai-design-skills`](https://github.com/elayadesign/ai-design-skills), v2.3 turns curated design knowledge into a deterministic end-to-end production engine:
+Inspired by [`elayadesign/ai-design-skills`](https://github.com/elayadesign/ai-design-skills), v2.4 turns curated design knowledge into a deterministic end-to-end production engine:
 1. **16 Built-in MIT Meta-Skills (`skills/*/SKILL.md`)**: Ready to drop directly into your agent—including `design-router` v2.3 (Phase 0 Pre-Design Discovery + single-engine decision matrices + 6 anti-slop laws + 4-step visual QA), **`combo-discovery-audit` (`Combo 0` Pre-Design Website & Brief Analysis)**, and **14 execution Combo Orchestrators**.
 2. **6 Aesthetic `DESIGN.md` + Tailwind v4 OKLCH Presets (`presets/*/`)**: Drop-in `DESIGN.md` contracts paired with production `tokens.css` variables (`obsidian-precision`, `swiss-editorial`, `tactile-daylight-bento`, `industrial-blueprint`, `atmospheric-cinema`, `kinetic-neo-brutalist`).
 3. **12 Complete Runnable Starter Templates (`templates/*/`)**: Copy-ready scaffolds starting with **Pre-Design Live Website Surface Auditing & Brand Fact-Locking (`discovery-audit-pack`)**, plus **Higgsfield Full-Stack Cinema Websites (TanStack SSR + Cloudflare D1 + A4 ScrollScrub + X-Ray)**, **Next.js B2B Scope/Dossier Configurators**, **0%-Idle Resilient GLSL 3D Stages**, **Client Boardroom Multi-Direction Galleries + Playwright 6-Viewport QA Probes**, Asymmetric Landing Pages, 4-Act Spline Scrollytelling, AI Agent Cockpits, 60fps Remotion Trailers, 12-Col HTML/SVG Decks, 3D Cutaways, and a 4-Stack Mobile/Spatial Pack.
-4. **103 Curated Upstream Skills (`registry.json`) — Zero Orphans**: Selective, on-demand installation of the best open-source UI, GSAP, Three.js, Blender 5.2, WebGL, Remotion, Storycraft Cinema, Mobile/Spatial, and Diagram skills directly from their upstream GitHub repositories—preserving upstream licenses (`MIT`, `Apache-2.0`, `AGPL-3.0`, `GPL-3.0`).
+4. **105 Curated Upstream Skills (`registry.json`) — Zero Orphans**: Selective, on-demand installation of the best open-source UI, Meta Astryx, GSAP, Three.js, Sculta Rust CAD, Blender 5.2, WebGL, Remotion, Storycraft Cinema, Mobile/Spatial, and Diagram skills directly from their upstream GitHub repositories—preserving upstream licenses (`MIT`, `Apache-2.0`, `AGPL-3.0`, `GPL-3.0`).
 5. **Portable Quarantine Security Scanner (`install.ps1` / `install.sh`)**: Every upstream skill is cloned with Git hooks disabled into an isolated quarantine directory, scanned for **prompt injection overrides, hidden bidirectional Unicode characters, malicious `package.json` lifecycle hooks, and remote shell execution pipes**, and auto-flattened if it contains a multi-skill suite.
 
 ---
@@ -79,7 +79,7 @@ chmod +x install.sh
 <summary><strong>3. Install Any of the 15 Workflow Combos (Fetches & Security-Audits Upstream Skills)</strong></summary>
 
 ```powershell
-# List all 16 Meta-Skills, 15 Combos, 6 Presets, 12 Templates, and 103 Upstream Skills
+# List all 16 Meta-Skills, 15 Combos, 6 Presets, 12 Templates, and 105 Upstream Skills
 .\install.ps1 -List
 
 .\install.ps1 -Combo discovery-audit -Target antigravity       # Combo 0: Pre-Design Website Audit & Fact-Lock
@@ -195,7 +195,8 @@ These are our primary agent skills that enforce design logic, reject AI slop, ex
 * **`make-interfaces-feel-better` ([`jakubkrehel/make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better))**: Practical craft skill by Jakub Krehel covering 16 concrete techniques and implementation details for typography, surfaces, spring animations, and UI feel.
 * **`refactoring-ui-skill` ([`s0xDk/refactoring-ui-skill`](https://github.com/s0xDk/refactoring-ui-skill))**: Applies the concrete design rules from Wathan & Schoger's *Refactoring UI*—constrained spacing/type/color/shadow scales, hierarchy through weight and color, and depth through emulated light.
 * **`design-for-ai` ([`ryanthedev/design-for-ai`](https://github.com/ryanthedev/design-for-ai))**: Teaches visual design fundamentals—typography, color, composition, proportions, and visual hierarchy.
-* **`kill-ai-slop` ([`yetone/kill-ai-slop`](https://github.com/yetone/kill-ai-slop))**, **`anti-slop` ([`dmmulroy/anti-slop`](https://github.com/dmmulroy/anti-slop))**, & **`desloppify` ([`peteromallet/desloppify`](https://github.com/peteromallet/desloppify))**: Field guides, linting rules, and agent harnesses that scan projects for visual, code, and copy tics of AI-generated products and strip them out.
+* **`unslop-anything` ([`erkamyaman/unslop-anything`](https://github.com/erkamyaman/unslop-anything))**, **`unslop` ([`avivgerz-hue/unslop`](https://github.com/avivgerz-hue/unslop))**, **`kill-ai-slop` ([`yetone/kill-ai-slop`](https://github.com/yetone/kill-ai-slop))**, **`anti-slop` ([`dmmulroy/anti-slop`](https://github.com/dmmulroy/anti-slop))**, & **`desloppify` ([`peteromallet/desloppify`](https://github.com/peteromallet/desloppify))**: Cross-platform mobile + web 45-rule slop detectors, wiring guards, field guides, and agent harnesses that scan projects for visual, code, and copy tics of AI-generated products and strip them out.
+* **`astryx` ([`meta/astryx`](https://github.com/meta/astryx))**: Meta's official open-source, fully customizable, agent-ready design system and CLI workflow (`@astryxdesign/core` + `@astryxdesign/cli`).
 * **`motion-video-kit` (The Gauntlet & Grammar — [`echris6/motion-video-kit`](https://github.com/echris6/motion-video-kit))**: Implements rigorous design logic for motion graphics. Includes the "Gauntlet loop" (an independent-critic quality gate), a codified motion grammar with 16 reusable mechanisms, and a strict quality bar for pacing, contrast, and audio targeting.
 * **`logo-design-skill` (Identity Logic — [`kaankiziltug/logo-design-skill`](https://github.com/kaankiziltug/logo-design-skill))**: Disciplined identity design logic using a reference library of 1,400+ SVG logos to study construction and category conventions, applying rigorous testing (optical corrections, squint tests, shelf tests) before generating production-ready branding kits.
 
@@ -255,7 +256,7 @@ These are our primary agent skills that enforce design logic, reject AI slop, ex
   * **[`oil-oil/oil-ui`](https://github.com/oil-oil/oil-ui)** (`oil-ui`, `oil-motion-effect`): UI direction comparison + browser-screenshot refinement and tactile micro-interaction contact-sheet motion QA.
   * **[`emilkowalski/skills`](https://github.com/emilkowalski/skills)** (`emil-design-eng`) & **[`benjitaylor/skills`](https://github.com/benjitaylor/skills)** (`stageshow`): Design-engineering taste, custom easing, and choreographed faux UI / cursor walkthroughs.
   * **[`fatihaydost/brand-identity-skill`](https://github.com/fatihaydost/brand-identity-skill)** (`brand-identity`) & **[`ClarkOhlenbusch/system-flow-diagrams`](https://github.com/ClarkOhlenbusch/system-flow-diagrams)** (`system-flow-diagrams`): Cohesive logo/type/palette brand kits with DTCG/PDF deliverables and interactive step-through architecture flow diagrams.
-  * **[`Aaryan1524/Visualize`](https://github.com/Aaryan1524/Visualize)** (`visualize`) & **[`wrong-nebula/forma`](https://github.com/wrong-nebula/forma)** (`forma`): Interactive Chrome-verified 3D CAD / tactile 2D explainers with Kokoro narration, and pure-Rust 16.9ms headless 3D B-rep modeling.
+  * **[`Aaryan1524/Visualize`](https://github.com/Aaryan1524/Visualize)** (`visualize`) & **[`wrong-nebula/sculta`](https://github.com/wrong-nebula/sculta)** (`sculta`, formerly `wrong-nebula/forma`): Interactive Chrome-verified 3D CAD / tactile 2D explainers with Kokoro narration, and ~0.8 MB WASM / ~1.7 MB native pure-Rust 5–17ms headless 3D B-rep solid modeling.
 
 ---
 
@@ -268,7 +269,8 @@ Granular engineering suites for high-performance web animations, custom GLSL sha
 * **`scroll-world` ([`oso95/scroll-world`](https://github.com/oso95/scroll-world))**: Agent skill that turns any brand into a scrollable 3D world landing page.
 * **`anatomy` ([`wheresryan22/anatomy`](https://github.com/wheresryan22/anatomy))**: Agent skill for creating detailed, interactive isometric SVG illustrations of real-world machines and complex systems with optional WebGL shaders and 3D effects.
 * **`3dviz-pro-max` ([`viettranx/3dviz-pro-max`](https://github.com/viettranx/3dviz-pro-max))**: Creative 3D visualization skill (Three.js/Blender scenes) featuring 223 recipes, 440 knowledge records, 22 proved kits, and 37 runnable studies.
-* **`threejs-game-skills` ([`majidmanzarpour/threejs-game-skills`](https://github.com/majidmanzarpour/threejs-game-skills)) & [`awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)**: 74+ portable `SKILL.md` skills for building playable, AAA-style Three.js, PixiJS, Phaser, Godot, Unity, Unreal, and Bevy experiences.
+* **`threejs-game-skills` ([`majidmanzarpour/threejs-game-skills`](https://github.com/majidmanzarpour/threejs-game-skills)), [`awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), & [`thedivergentai/Game-Dev-Agentic-Skills`](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)**: 250+ portable `SKILL.md` skills across Three.js, PixiJS, Phaser, Godot 4.7+ (99 skills, 27 genre blueprints), Unity, Unreal, and Bevy ECS.
+* **Core 3D Runtime, Mesh Optimization & Frame Debugging**: **[`mrdoob/three.js`](https://threejs.org/)** (now shipping `AGENTS.md` + `llms.txt`), **[`donmccurdy/glTF-Transform`](https://gltf-transform.dev)** (`@gltf-transform/cli` `.glb`/`.gltf` optimization), **[`baldurk/renderdoc`](https://renderdoc.org)** (GPU frame/shader debugger), **[`Quentincls/localmesh-engine`](https://github.com/Quentincls/localmesh-engine)** (8GB+ VRAM offline TRELLIS.2 photo-to-mesh), & **[`Tencent-Hunyuan/Hunyuan3D-2.1`](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)** (PBR image-to-3D).
 
 ---
 
@@ -348,7 +350,9 @@ Curated component libraries, shader playgrounds, brand `DESIGN.md` vaults, and i
 | **[`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill)** | Video/Audio Processing | Exposes 42 local FFmpeg video/audio editing tools via a machine-readable contract and MCP server. |
 | **[`CopilotKit/generative-ui`](https://github.com/CopilotKit/generative-ui)** | Generative UI Protocols | Reference MCP Apps, AG-UI, and A2UI/Open-JSON-UI generative interface implementations. |
 | **[`allvoicelab/AllVoiceLab-MCP`](https://github.com/allvoicelab/AllVoiceLab-MCP)** | Voice & Video Dubbing | Official MCP server for TTS voiceovers, voice cloning, and video translation. |
-| **[`wrong-nebula/forma`](https://github.com/wrong-nebula/forma)** (`Forma MCP`) | Headless Rust 3D CAD | Pure-Rust B-rep modeling engine & zero-GPU studio renderer (~16.9ms GLB export via declarative pipe syntax). |
+| **[`wrong-nebula/sculta`](https://github.com/wrong-nebula/sculta)** (`Sculta MCP`, formerly `forma`) | Headless Rust 3D CAD | Pure-Rust B-rep solid modeling engine & zero-GPU studio renderer (`sculta-3d` WASM/native MCP, 5–17ms `.glb`/`.step`/`.3mf`/`.svg` export). |
+| **[`Coding-Solo/godot-mcp`](https://github.com/Coding-Solo/godot-mcp)** | Godot 4 Engine | MCP server interfacing AI agents with the Godot editor, project runner, and debug console. |
+| **[`CoplayDev/unity-mcp`](https://github.com/CoplayDev/unity-mcp)** | Unity 3D Editor | MCP bridge connecting AI assistants to Unity Editor scenes, assets, and C# automation. |
 
 *(Additional ecosystem video & interior-design resources indexed in `registry.json`: **[`ghost233lism/StateWeaver`](https://github.com/ghost233lism/StateWeaver)** & **[`MeltFlexDevs/skills`](https://github.com/MeltFlexDevs/skills)**.)*
 

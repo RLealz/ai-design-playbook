@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "name": "ai-design-playbook",
-  "description": "Hybrid AI Design Meta-Router with Phase 0 Pre-Design Discovery, 15 Workflow Combos (Combo 0 + Combos 1-14), 6 DESIGN.md Token Presets, 12 Runnable Starter Templates, and 103 Security-Audited Upstream Skills.",
+  "description": "Hybrid AI Design Meta-Router with Phase 0 Pre-Design Discovery, 15 Workflow Combos (Combo 0 + Combos 1-14), 6 DESIGN.md Token Presets, 12 Runnable Starter Templates, and 105 Security-Audited Upstream Skills.",
   "localSkills": [
     {
       "id": "design-router",
@@ -118,7 +118,9 @@
         "claude-design-skill",
         "oil-ui",
         "oil-motion-effect",
-        "emil-design-eng"
+        "emil-design-eng",
+        "unslop-anything",
+        "astryx"
       ]
     },
     "scroll-3d-world": {
@@ -149,7 +151,7 @@
         "cutaway",
         "teardown",
         "visualize",
-        "forma"
+        "sculta"
       ]
     },
     "vibe-prototyping": {
@@ -171,7 +173,8 @@
         "oil-ui",
         "oil-motion-effect",
         "stageshow",
-        "emil-design-eng"
+        "emil-design-eng",
+        "astryx"
       ]
     },
     "viral-launch-video": {
@@ -293,7 +296,9 @@
         "oil-ui",
         "oil-motion-effect",
         "stageshow",
-        "emil-design-eng"
+        "emil-design-eng",
+        "unslop-anything",
+        "astryx"
       ]
     },
     "blender-game-assets": {
@@ -310,7 +315,7 @@
         "spritecast",
         "pixelfx",
         "3dviz-pro-max",
-        "forma"
+        "sculta"
       ]
     },
     "brand-social-growth": {
@@ -342,7 +347,8 @@
         "design-motion-principles",
         "make-interfaces-feel-better",
         "text-to-lottie",
-        "emil-design-eng"
+        "emil-design-eng",
+        "unslop-anything"
       ]
     },
     "higgsfield-websites": {
@@ -1185,12 +1191,12 @@
       "description": "Design engineering skill distilling practical craft on when to animate, custom easing curves, responsive controls, and Before/After/Why code reviews."
     },
     {
-      "id": "forma",
-      "repo": "wrong-nebula/forma",
+      "id": "sculta",
+      "repo": "wrong-nebula/sculta",
       "subPath": "SKILL.md",
       "category": "3D, WebGL & Animation",
       "license": "GPL-3.0",
-      "description": "Pure-Rust headless 3D B-rep CAD modeling and zero-GPU studio rendering skill (~16.9ms GLB export via declarative Forma-Pipe syntax and MCP)."
+      "description": "Pure-Rust headless 3D B-rep CAD modeling and zero-GPU studio rendering skill (~0.8 MB WASM / ~1.7 MB native, 5-17ms GLB/STEP/3MF/SVG/PNG export via Sculta-Pipe and MCP; renamed from wrong-nebula/forma)."
     },
     {
       "id": "system-flow-diagrams",
@@ -1199,6 +1205,22 @@
       "category": "Decks, Diagrams & Publications",
       "license": "MIT",
       "description": "Generates interactive, responsive HTML/SVG system-flow diagrams with movable cards, boundaries, curved arrows, and step-through narration."
+    },
+    {
+      "id": "unslop-anything",
+      "repo": "erkamyaman/unslop-anything",
+      "subPath": "skills/unslop-anything",
+      "category": "Design Logic & Motion Grammar",
+      "license": "MIT",
+      "description": "Cross-platform mobile + web AI-slop UI/UX diagnostician with a 45-rule zero-dependency detector, SARIF output, behavioral wiring guard, and native restyle treatments."
+    },
+    {
+      "id": "astryx",
+      "repo": "meta/astryx",
+      "subPath": "plugins/astryx/skills/astryx",
+      "category": "Core Design Engines",
+      "license": "MIT",
+      "description": "Meta's official open-source, customizable, agent-ready design system and UI library workflow skill (@astryxdesign/core + @astryxdesign/cli)."
     }
   ],
   "designResources": [
@@ -1477,6 +1499,42 @@
       "url": "https://github.com/MeltFlexDevs/skills",
       "repo": "MeltFlexDevs/skills",
       "category": "AI Interior Design Skills & MCP"
+    },
+    {
+      "name": "Meta Astryx Design System",
+      "url": "https://astryx.atmeta.com",
+      "repo": "meta/astryx",
+      "category": "Agent-Ready Open-Source Design System"
+    },
+    {
+      "name": "Three.js Core",
+      "url": "https://threejs.org/",
+      "repo": "mrdoob/three.js",
+      "category": "JavaScript 3D WebGL/WebGPU Library (AGENTS.md + llms.txt)"
+    },
+    {
+      "name": "glTF-Transform",
+      "url": "https://gltf-transform.dev",
+      "repo": "donmccurdy/glTF-Transform",
+      "category": "glTF 2.0 / GLB Optimization & Compression SDK + CLI"
+    },
+    {
+      "name": "RenderDoc",
+      "url": "https://renderdoc.org",
+      "repo": "baldurk/renderdoc",
+      "category": "Standalone D3D/Vulkan/OpenGL/WebGL Frame Debugger"
+    },
+    {
+      "name": "LocalMesh Engine & Hunyuan3D-2.1",
+      "url": "https://local-mesh.com/localmesh-engine/",
+      "repo": "Quentincls/localmesh-engine",
+      "category": "Image-to-3D Textured Mesh & PBR Generators (8-16GB VRAM)"
+    },
+    {
+      "name": "Game-Dev Agentic Skills",
+      "url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills",
+      "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+      "category": "184 Godot 4.7+ & Bevy ECS Game-Dev Skills"
     }
   ],
   "mcpServers": [
@@ -1546,9 +1604,19 @@
       "domain": "Voice & Video Dubbing"
     },
     {
-      "name": "Forma MCP",
-      "repo": "wrong-nebula/forma",
-      "domain": "Headless Rust 3D CAD & GLB Export"
+      "name": "Sculta MCP",
+      "repo": "wrong-nebula/sculta",
+      "domain": "Headless Rust 3D CAD & GLB/STEP Export"
+    },
+    {
+      "name": "Godot MCP",
+      "repo": "Coding-Solo/godot-mcp",
+      "domain": "Godot 4 Game Engine Automation"
+    },
+    {
+      "name": "Unity MCP",
+      "repo": "CoplayDev/unity-mcp",
+      "domain": "Unity Editor Scene, Asset & Script Bridge"
     }
   ],
   "presets": [
